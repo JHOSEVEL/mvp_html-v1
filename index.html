@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobWay - Recrutamento Inteligente</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="brand-text bg-brand-green">JOBWAY</span>
+            </div>
+            <button class="nav-toggle" aria-label="Abrir menu">☰</button>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">Sobre</a>
+                <a href="#lead" class="nav-link">Cadastro</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="animate-pulse font-bold text-green-500"> * Lider de recrutamento em Florianópolis</span>
+                <h1 class="hero-title">
+                    Recrutamento Inteligente<br>
+                    <span class="hero-highlight">em Santa Catarina</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Conectamos profissionais qualificados com empresas que valorizam talento.
+                    Cadastre seu perfil e seja encontrado pelas melhores oportunidades.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('lead')">Cadastrar Perfil</button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('about')">Saiba Mais</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                
+                <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80" alt="Conexão de talentos e empresas" loading="lazy">
+
+                <div class="match-card absolute animate-bounce glass-card rounded-[2rem] shadow-2xl z-20">
+                    <div class="flex items-center gap-5">
+                        <div class="match-icon w-14 h-14 text-white rounded-2xl flex items-center justify-center shadow-lg">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="match-title leading-none mb-1">Match Encontrado!</p>
+                            <p class="match-subtitle">Vaga preenchida em 14h</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- User Journey Section -->
+    <section class="user-journey">
+        <div class="container">
+            <h2 class="section-title">Como Funciona</h2>
+            <div class="journey-grid">
+                <div class="journey-card">
+                    <img class="card-image" src="https://images.unsplash.com/photo-1556155092-490a1ba16284?auto=format&fit=crop&w=600&q=80" alt="Cadastro de perfil" loading="lazy">
+                    <div class="journey-icon">📝</div>
+                    <h3>Cadastre-se</h3>
+                    <p>Preencha seu perfil profissional com suas habilidades e experiências.</p>
+                </div>
+                <div class="journey-card">
+                    <img class="card-image" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80" alt="Conexão com empresas" loading="lazy">
+                    <div class="journey-icon">🎯</div>
+                    <h3>Seja Encontrado</h3>
+                    <p>Nossa IA conecta você com empresas que buscam seu perfil.</p>
+                </div>
+                <div class="journey-card">
+                    <img class="card-image" src="https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?auto=format&fit=crop&w=600&q=80" alt="Oportunidades de trabalho" loading="lazy">
+                    <div class="journey-icon">💼</div>
+                    <h3>Receba Oportunidades</h3>
+                    <p>Tenha acesso às melhores vagas do mercado catarinense.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- City Grid Section -->
+    <section class="city-grid">
+        <div class="container">
+            <h2 class="section-title">Presente em Todo o Estado</h2>
+            <div class="cities">
+                <div class="city-card">
+                    <img class="city-image" src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=600&q=80" alt="Florianópolis" loading="lazy">
+                    <h3>Florianópolis</h3>
+                    <p>Centro tecnológico e inovação</p>
+                </div>
+                <div class="city-card">
+                    <img class="city-image" src="https://images.unsplash.com/photo-1483721310020-03333e577078?auto=format&fit=crop&w=600&q=80" alt="Joinville" loading="lazy">
+                    <h3>Joinville</h3>
+                    <p>Polo industrial e manufatura</p>
+                </div>
+                <div class="city-card">
+                    <img class="city-image" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=80" alt="Blumenau" loading="lazy">
+                    <h3>Blumenau</h3>
+                    <p>Vale do Itajaí - Tecnologia</p>
+                </div>
+                <div class="city-card">
+                    <img class="city-image" src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=600&q=80" alt="Chapecó" loading="lazy">
+                    <h3>Chapecó</h3>
+                    <p>Região Oeste - Agronegócio</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Por que escolher o JobWay?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <img class="feature-image" src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=600&q=80" alt="IA e tecnologia" loading="lazy">
+                    <div class="feature-icon">🤖</div>
+                    <h3>IA Avançada</h3>
+                    <p>Matching inteligente entre candidatos e vagas usando algoritmos de aprendizado de máquina.</p>
+                </div>
+                <div class="feature-card">
+                    <img class="feature-image" src="https://images.unsplash.com/photo-1494959764136-5ebf1b9d1d90?auto=format&fit=crop&w=600&q=80" alt="Equipe rápida" loading="lazy">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Rápido e Eficiente</h3>
+                    <p>Processo de recrutamento otimizado que reduz tempo e aumenta a qualidade das contratações.</p>
+                </div>
+                <div class="feature-card">
+                    <img class="feature-image" src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=600&q=80" alt="Match perfeito" loading="lazy">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Match Perfeito</h3>
+                    <p>Conectamos profissionais com oportunidades que realmente se encaixam no seu perfil.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Canada Section -->
+    <section class="canada-section">
+        <div class="container">
+            <div class="canada-content">
+                <div class="canada-text">
+                    <h2>Expansão Internacional</h2>
+                    <p>Prepare-se para oportunidades no mercado canadense. Nosso sistema identifica profissionais com potencial para trabalhar no exterior.</p>
+                    <div class="canada-flag">🇨🇦</div>
+                </div>
+                <div class="canada-image">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Mercado canadense" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-visual">
+                <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="Crescimento em resultados" loading="lazy">
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Profissionais Cadastrados</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Empresas Parceiras</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">95%</div>
+                    <div class="stat-label">Taxa de Satisfação</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">🚀 Quem é a JOBWAY?</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        O JobWay é uma plataforma de recrutamento e seleção que utiliza inteligência artificial
+                        para conectar profissionais qualificados com as melhores oportunidades de emprego em
+                        Santa Catarina, para conectar talentos às oportunidades ideais, eliminando as barreiras da busca manual e da burocracia no recrutamento.
+                    </p>
+                    <p> 
+                        Nascemos em Santa Catarina para resolver a demora nas contratações locais e servir como a ponte definitiva para quem busca
+                        não apenas um emprego, mas uma carreira com oportunidades internacionais.
+                    </p>
+                    <h2>🎯 Nossa Missão</h2>
+                    <p>
+                        é fazer com que nenhuma vaga fique aberta por falta de conexão e nenhum talento fique invisível por falta de oportunidade.
+                        Queremos simplificar a vida de quem contrata e acelerar os sonhos de quem trabalha,
+                        garantindo que o "match" perfeito aconteça em dias, não em semanas.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" alt="Equipe de profissionais" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Form Section -->
+    <section id="lead" class="lead-form">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-header">
+                    <div class="brand-small">JOBWAY</div>
+                    <h2 class="form-title">Cadastro Profissional</h2>
+                </div>
+                <div class="form-visual">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Candidato preenchendo formulário" loading="lazy">
+                </div>
+
+                <!-- Success Message -->
+                <div id="success-message" class="success-message" style="display: none;">
+                    ✅ Perfil enviado com sucesso!
+                </div>
+
+                    <form id="leadForm" method="POST" action="https://script.google.com/macros/s/AKfycbzpwkwpjMoxPtOsUy6PVpLOun37BhkW5yKNtB6Hz_vo3cVXwZfR_gaYHZusEDWNYFR8/exec">
+        
+                        <div class="form-section">
+                            <h2 class="form-section-title" color="--secondary-color">Dados Pessoais</h2>
+                            <input name="Name" type="text" placeholder="Nome Completo" required>
+                            <input name="Email" type="email" placeholder="E-mail Profissional" required>
+                            <div class="grid-2">
+                                <input type="tel" name="WhatsApp" placeholder="WhatsApp (com DDD)" required>
+                                <input type="text" name="CEP" id="cep" placeholder="CEP (00000-000)" pattern="[0-9]{5}-[0-9]{3}" required>
+                            </div>
+                            <div class="grid-2">
+                                <input type="text" name="Cidade" id="cidade" placeholder="Cidade" required>
+                                <input type="text" name="Estado" id="estado" placeholder="Estado" required>
+                            </div>
+                            <input type="text" name="bairro" id="bairro" placeholder="Bairro" required>
+                        </div>
+
+                        <div class="form-section">
+                            <h2>Experiência Profissional</h2>
+                            <input type="text" name="Cargo" id="cargo" placeholder="Seu Cargo Atual ou Desejado" required>
+                            <input type="text" name="Experiencia" id="experiencias" placeholder="Resumo de Experiências (Ex: 5 anos em TI)" required>
+                            <input type="text" name="Habilidades" id="Habilidades" placeholder="Habilidades Técnicas (Hard Skills)" required>
+                            
+                            <p style="text-align: left; margin-bottom: 10px;">Suas Soft Skills:</p>
+                            <div class="checkbox-group">
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="SoftSkills" value="design" checked> Autodidata
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="SoftSkills" value="dedicado" > Dedicado
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="SoftSkills" value="dedicado" > Determinado
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="SoftSkills" value="dedicado" > Resiliente
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="SoftSkills" value="dedicado" > Proativo
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="SoftSkills" value="dedicado" > Colaborativo
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="SoftSkills" value="dedicado" > Comunicativo
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="SoftSkills" value="dedicado" > Organizado
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="SoftSkills" value="dedicado" > Criativo
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="SoftSkills" value="dedicado" > Flexível
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="SoftSkills" value="dedicado" > Empático
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="SoftSkills" value="dedicado"> Liderança
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="SoftSkills" value="dedicado" > Pensamento Analitico
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h2>Idiomas e Mensagem</h2>
+                            <div class="checkbox-group">
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="Ingles" value="avancado"> Inglês Avançado
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="Ingles" value="intermediario"> Inglês Intermediário
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="Ingles" value="basico"> Inglês Básico
+                                </label>
+                            </div>
+                            <textarea class="textarea-field" name="Descricao" placeholder="Fale um pouco sobre seus objetivos..." required></textarea>
+                        </div>
+
+                        <div class="form-section" style="border-bottom: none;">
+                            <h2>Interrese em fazer Intercambio no Canadá?</h2>
+                            <div class="radio-group">
+                                <label class="radio-item">
+                                    <input type="radio" name="Canada" value="sim"> 🇨🇦 Sim, tenho interesse
+                                </label>
+                                <label class="radio-item">
+                                    <input type="radio" name="Canada" value="nao"> No momento não
+                                </label>
+                            </div>
+                        </div>
+
+                        <button type="submit">DAR MATCH NA MINHA CARREIRA 🚀</button>
+                    </form>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="brand-text">JOBWAY</span>
+                    <p>Recrutamento Inteligente em Santa Catarina</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">Sobre</a>
+                    <a href="#lead">Cadastro</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 JobWay. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="carousel.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const navToggle = document.querySelector('.nav-toggle');
+            const navLinks = document.querySelector('.nav-links');
+
+            if (navToggle && navLinks) {
+                navToggle.addEventListener('click', function() {
+                    navLinks.classList.toggle('open');
+                });
+            }
+
+            // Handle form submission
+            const leadForm = document.getElementById('leadForm');
+            if (leadForm) {
+                leadForm.addEventListener('submit', function(event) {
+                    event.preventDefault(); // Prevent default form submission
+
+                    // Collect form data
+                    const formData = new FormData(leadForm);
+
+                    // Submit the form data via fetch
+                    fetch(leadForm.action, {
+                        method: 'POST',
+                        body: formData
+                    })
+                    .then(response => {
+                        // Show success message
+                        const successMessage = document.getElementById('success-message');
+                        if (successMessage) {
+                            successMessage.style.display = 'block';
+                        }
+
+                        // Clear the form
+                        leadForm.reset();
+
+                        // Reload the page after a short delay
+                        setTimeout(function() {
+                            window.location.reload();
+                        }, 2000);
+                    })
+                    .catch(error => {
+                        console.error('Error submitting form:', error);
+                        // Still reload or handle error
+                        window.location.reload();
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
